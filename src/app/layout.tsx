@@ -18,7 +18,18 @@ export const metadata: Metadata = {
   description: "Platform sewa-menyewa barang antar warga, mulai dari kampus UGM. Identitas terverifikasi, jaminan tercatat, foto bukti kondisi, dan mediasi sengketa.",
   applicationName: "Sewain",
   appleWebApp: { capable: true, title: "Sewain", statusBarStyle: "default" },
-  openGraph: { title: "Sewain", description: "Sewa barang dekat kos, tanpa beli.", locale: "id_ID", type: "website" },
+  openGraph: {
+    title: "Sewain — sewa barang dekat kos, tanpa beli",
+    description: "Platform sewa-menyewa barang antar warga, mulai dari kampus UGM. Identitas terverifikasi, jaminan tercatat, foto bukti kondisi.",
+    siteName: "Sewain",
+    locale: "id_ID",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sewain — sewa barang dekat kos, tanpa beli",
+    description: "Platform sewa-menyewa barang antar warga sekitar kampus UGM.",
+  },
   // Prototype: keep it out of search engines.
   robots: { index: false, follow: false },
 };
