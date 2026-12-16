@@ -84,6 +84,7 @@ jobs:
       github.event_name != 'pull_request' && github.repository_owner == 'mrfroglab' &&
       (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
     runs-on: self-hosted
+    environment: production
     env:
       STACK: ${{ github.ref == 'refs/heads/main' && '/opt/stacks/apps/sewain' || '/opt/stacks/apps/sewain-staging' }}
       CONTAINER: ${{ github.ref == 'refs/heads/main' && 'sewain-web' || 'sewain-staging-web' }}
